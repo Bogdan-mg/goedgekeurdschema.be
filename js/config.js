@@ -51,7 +51,7 @@ window.SITE = {
 
   // Tijdelijke actie: korting in euro op elk pakket. Verdwijnt vanzelf na de datum "tot".
   // Zet promo op null om de actie te stoppen.
-  promo: { naam: "Najaarsactie", korting: 50, tot: "2026-11-30" },
+  promo: null,
 
   // Wat zit er in elk pakket?
   inbegrepen: [
